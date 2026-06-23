@@ -18,13 +18,13 @@ export function About() {
             {/* Luminous gradient frame */}
             <div className="group relative rounded-[5rem_1.5rem_5rem_1.5rem] bg-gradient-to-br from-[var(--accent)]/70 via-white/10 to-[var(--accent-2)]/70 p-px">
               <div className="overflow-hidden rounded-[5rem_1.5rem_5rem_1.5rem]">
-                <div className="relative aspect-square">
+                <div className="relative aspect-[829/832]">
                   <Image
                     src={site.avatar}
                     alt={site.name}
                     fill
                     sizes="(max-width: 1024px) 20rem, 30vw"
-                    className="object-cover object-top grayscale transition-all duration-700 ease-out group-hover:scale-[1.03] group-hover:grayscale-0"
+                    className="object-cover object-top transition-transform duration-700 ease-out group-hover:scale-[1.03]"
                   />
                   {/* Caption */}
                   <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/75 to-transparent p-4">
