@@ -21,7 +21,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || "https://dmytro-sliezko.vercel.app"),
+  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || "https://grayson-chen.vercel.app"),
   title: `${site.name} — ${site.title}`,
   description: site.tagline,
   keywords: [

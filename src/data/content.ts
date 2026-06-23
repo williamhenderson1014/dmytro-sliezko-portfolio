@@ -3,7 +3,7 @@
 // ============================================================================
 
 export const site = {
-  name: "Dmytro Sliezko",
+  name: "Grayson Chen",
   title: "Senior Software Engineer & AI Solutions Architect",
   // Long line — used for SEO / meta description:
   tagline:
@@ -12,14 +12,15 @@ export const site = {
   heroTagline: "Building SaaS platforms, AI-powered apps & systems that scale.",
   yearsExperience: 8,
   location: "", // optional, e.g. "Calgary, Canada"
-  email: "slizkodima199910@gmail.com",
+  email: "graysonchen003@gmail.com",
   resumeUrl: "", // optional, e.g. "/resume.pdf" (drop file in /public)
-  avatar: "/dmytro.png", // your photo, served from public/
+  avatar: "/grayson.png", // your photo, served from public/
 };
 
 export const socials = [
-  { label: "Email", href: "mailto:slizkodima199910@gmail.com", handle: "slizkodima199910@gmail.com", icon: "mail" },
-  { label: "WhatsApp", href: "https://wa.me/380998597731", handle: "+380 99 859 7731", icon: "whatsapp" },
+  { label: "Email", href: "mailto:graysonchen003@gmail.com", handle: "graysonchen003@gmail.com", icon: "mail" },
+  { label: "WhatsApp", href: "https://wa.me/15878758589", handle: "+1 (587) 875-8589", icon: "whatsapp" },
+  { label: "LinkedIn", href: "https://www.linkedin.com/in/grayson-chen-dev/", handle: "/grayson-chen-dev", icon: "linkedin" },
   { label: "GitHub", href: "https://github.com/devnight0507", handle: "/devnight0507", icon: "github" },
 ] as const;
 
