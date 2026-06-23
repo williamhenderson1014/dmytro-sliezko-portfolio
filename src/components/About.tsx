@@ -18,7 +18,7 @@ export function About() {
             {/* Luminous gradient frame */}
             <div className="group relative rounded-[5rem_1.5rem_5rem_1.5rem] bg-gradient-to-br from-[var(--accent)]/70 via-white/10 to-[var(--accent-2)]/70 p-px">
               <div className="overflow-hidden rounded-[5rem_1.5rem_5rem_1.5rem]">
-                <div className="relative aspect-[4/5]">
+                <div className="relative aspect-[615/701]">
                   <Image
                     src={site.avatar}
                     alt={site.name}
